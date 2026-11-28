@@ -1,0 +1,7 @@
+---
+title: Ignacio Urria Yáñez
+order: 4
+subtitle: "PhD Researcher, TU Delft"
+description: "Ignacio's research integrates multivariate, multiscale, and longitudinal methods to better understand the causes, patterns, and consequences of sociospatial inequalities. He is interested in the role of time and space in the analysis of social stratification and how these concepts can be operationalised in urban analytics, and in promoting open and reproducible science through open software and accessible ways of sharing research online. He has been part of Rbanism since the first year of his PhD, as a mapper in the #30DayMapChallenge, as a participant and instructor of the Geospatial Data Carpentry for Urbanism, and now as a core member."
+image: ../../../../assets/imgs/about/team/ignacio.jpg
+---

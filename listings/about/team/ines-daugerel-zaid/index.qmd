@@ -1,0 +1,7 @@
+---
+title: Inès Daugerel Zaid
+order: 5
+subtitle: "PhD Researcher and Junior Lecturer in Urban Data Science, TU Delft"
+description: "Inès is a PhD Researcher and Junior Lecturer in Urban Data Science who tends to think on her feet, whether on a trail or in her research on space, time, and movement. She develops methods linking spatiotemporal urban analytics with design reasoning to understand long-term transformation in the built environment. A decade in practice has given her a taste for connecting scales, bridging disciplines, and asking awkward (but useful!) questions. She brings these habits to teaching, research and Rbanism, through collective, hands-on learning and reproducible approaches."
+image: ../../../../assets/imgs/about/team/ines.jpg
+---

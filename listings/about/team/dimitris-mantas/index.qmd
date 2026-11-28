@@ -1,6 +1,0 @@
----
-title: Dimitris Mantas
-subtitle: (Former) Community Assistant, TU Delft 
-description: Dimitris is deeply interested in artificial intelligence, computer vision and operational research applications in numerous sub-disciplines within the broad field of civil engineering.
-image: ../../../../assets/imgs/about/team/dimitris.jpg
----
