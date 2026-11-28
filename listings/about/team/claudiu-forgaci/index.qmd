@@ -1,5 +1,6 @@
 ---
 title: Claudiu Forgaci
+order: 1
 subtitle: Assistant Professor of Urban Design and Analytics, TU Delft
 description: Claudiu is an urbanist with keen interest in urban morphometrics and [[urban resilience]{.underline}](https://www.4tu.nl/resilience/about-us/our-people/researchers-people/Claudiu-Forgaci/). He develops design-driven methods, [[open datasets]{.underline}](https://data.4tu.nl/authors/aec0501c-ae81-40a6-8e02-e32c8c838203), and [[software]{.underline}](https://github.com/cforgaci) that facilitate comparative urban analysis. He also advocates for open science in research and teaching, and help build communities that support its practice.
 image: ../../../../assets/imgs/about/team/claudiu.jpg
