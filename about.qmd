@@ -8,9 +8,8 @@ listing:
   id: team
   contents: listings/about/team
   fields: [title, subtitle, description, image]
-  sort: "title asc"
+  sort: "order asc"
   type: grid
-  max-items: 4
   image-height: 128px
   grid-item-border: false
   max-description-length: 99999
