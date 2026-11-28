@@ -1,0 +1,73 @@
+<%
+const repo = 'https://github.com/Rbanism/30DayMapChallenge2026';
+const enc = (p) => p.split('/').map(encodeURIComponent).join('/');
+const imgDir = 'assets/imgs/30dmc2026';
+const fence = '`````';
+%>
+
+::: {.dmc-grid}
+
+<% for (const item of items) { %>
+::: {#map-<%- item.id %> .dmc-card data-day="<%- item.day %>"}
+
+```{=html}
+<button type="button" class="dmc-open" aria-haspopup="dialog">
+<img src="<%- imgDir %>/thumbs/<%- item.id %>.jpg" alt="<%- item.title %>, map by <%- item.author %>" loading="lazy" decoding="async" class="dmc-thumb">
+<span class="dmc-meta">
+<span class="dmc-day">Nov <%- item.day %> &middot; <%- item.theme %></span>
+<span class="dmc-title"><%- item.title %></span>
+<span class="dmc-author"><%- item.author %></span>
+</span>
+</button>
+```
+
+::: {.dmc-detail hidden=""}
+
+```{=html}
+<a class="dmc-full-link" href="<%- imgDir %>/maps/<%- item.id %>.jpg" target="_blank" rel="noopener">
+<img data-src="<%- imgDir %>/maps/<%- item.id %>.jpg" alt="<%- item.title %>, map by <%- item.author %>" class="dmc-full">
+</a>
+```
+
+::: {.dmc-info}
+
+```{=html}
+<p class="dmc-day">Nov <%- item.day %> &middot; <%- item.theme %></p>
+<h3 class="dmc-detail-title"><%- item.title %></h3>
+<p class="dmc-author">by <%- item.author %></p>
+```
+
+<% if (item.map_description) { %>
+::: {.dmc-desc}
+<%= item.map_description %>
+:::
+<% } %>
+
+<% if (item.packages && item.packages.length) { %>
+```{=html}
+<p class="dmc-pkgs"><% for (const pkg of item.packages) { %><code><%- pkg %></code> <% } %></p>
+```
+<% } %>
+
+:::
+
+<% if (item.excerpt) { %>
+<%= fence %>{.r .dmc-code}
+<%= item.excerpt.split('\n').map((l) => l.trimEnd()).join('\n') %>
+<%= fence %>
+<% } %>
+
+```{=html}
+<p class="dmc-links">
+<% if (item.code_file) { %><a href="<%- repo %>/blob/main/<%- enc(item.code_file) %>" target="_blank" rel="noopener">Full code on GitHub</a><% } %>
+<a href="<%- repo %>/tree/main/<%- enc(item.folder) %>" target="_blank" rel="noopener">Submission folder</a>
+</p>
+```
+
+:::
+
+:::
+
+<% } %>
+
+:::

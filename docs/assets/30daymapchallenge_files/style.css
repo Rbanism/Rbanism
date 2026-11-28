@@ -1,0 +1,417 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Fira+Code:wght@400;500;700&display=swap');
+
+:root {
+  --pf-grey: #e0e0e1;
+  --pf-gold: #D9B22C;
+  --pf-black: #303030;
+  --pf-heading-font: 'Montserrat', sans-serif;
+  --pf-body-font: 'Fira Code', monospace;
+}
+
+body {
+  background: var(--pf-grey);
+  color: var(--pf-black);
+  font-family: var(--pf-body-font);
+  margin: 0;
+}
+
+#quarto-content,
+#quarto-content > main.content {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+.quarto-title-block, #title-block-header { display: none; }
+
+.pf-hero {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2.5rem 0 2.5rem;
+}
+
+.pf-poster-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pf-section {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 2.5rem;
+}
+
+.pf-section h2 {
+  font-family: var(--pf-heading-font);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  border-bottom: 4px solid var(--pf-gold);
+  padding-bottom: 0.3rem;
+  display: inline-block;
+}
+
+.pf-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.1rem;
+  margin: 1.2rem 0 0.5rem 0;
+}
+
+.pf-card {
+  background: #ffffff;
+  border: 1px solid #cfccc2;
+  border-top: 5px solid var(--pf-gold);
+  padding: 1.1rem 1.1rem 1.3rem 1.1rem;
+}
+
+.pf-card h4 {
+  font-family: var(--pf-heading-font);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.15;
+}
+
+.pf-card p {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.pf-section table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: transparent;
+  border: none;
+  --bs-table-bg: var(--pf-grey);
+  --bs-table-striped-bg: transparent;
+  --bs-table-hover-bg: transparent;
+  --bs-table-border-color: transparent;
+}
+
+.pf-section table > :not(caption) > * > *,
+.pf-section th,
+.pf-section td {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.pf-section thead,
+.pf-section tbody,
+.pf-section tr {
+  border: none !important;
+}
+
+.pf-section thead th {
+  border-bottom: 3px solid var(--pf-gold) !important;
+  font-family: var(--pf-heading-font);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.pf-footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 2.5rem 3rem 2.5rem;
+  font-weight: 700;
+}
+
+.pf-footer a {
+  color: var(--pf-black);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--pf-heading-font);
+  font-weight: 900;
+  color: var(--pf-black);
+}
+
+/* Override the site theme's `* { color: $font-color }` */
+.pf-section, .pf-section *,
+.pf-footer, .pf-footer * {
+  color: var(--pf-black);
+}
+
+.pf-cta {
+  margin: 2rem 0 0.5rem 0;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #cfccc2;
+  border-left: 6px solid var(--pf-gold);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.pf-cta-text {
+  margin: 0;
+  font-weight: 700;
+  flex: 1 1 260px;
+}
+
+.pf-section a.pf-cta-button {
+  display: inline-block;
+  background: var(--pf-gold);
+  color: var(--pf-black);
+  font-family: var(--pf-heading-font);
+  font-weight: 900;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  padding: 0.75rem 1.6rem;
+  border: 2px solid var(--pf-black);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.pf-section a.pf-cta-button:hover,
+.pf-section a.pf-cta-button:focus-visible {
+  background: var(--pf-black);
+  color: var(--pf-gold);
+}
+
+.pf-cta.pf-cta-top {
+  margin: 0 0 1rem 0;
+}
+
+/* Phones: tighter gutters and spacing */
+@media (max-width: 600px) {
+  .pf-hero { padding: 0; }
+  .pf-section { padding: 1.5rem 0; }
+  .pf-footer { padding: 1rem 0 2rem 0; }
+  .pf-section h2 { font-size: 1.25rem; }
+  .pf-cards { grid-template-columns: 1fr; gap: 0.8rem; }
+  .pf-cta { padding: 1.1rem; }
+}
+
+/* Map gallery (cards from listings/30dmc2026/maps.yml via gallery.ejs) */
+.pf-gallery {
+  --pf-gal-width: min(1040px, calc(100vw - 2rem));
+  width: var(--pf-gal-width);
+  margin-left: calc(50% - var(--pf-gal-width) / 2);
+}
+
+.dmc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 0.5rem 0;
+}
+
+.dmc-card {
+  background: #ffffff;
+  border: 1px solid #cfccc2;
+  border-top: 5px solid var(--pf-gold);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dmc-card:hover,
+.dmc-card:focus-within {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(48, 48, 48, 0.18);
+}
+
+.dmc-open {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: zoom-in;
+  font: inherit;
+}
+
+.dmc-open:focus-visible {
+  outline: 3px solid var(--pf-black);
+  outline-offset: 2px;
+}
+
+.dmc-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+  background: var(--pf-grey);
+}
+
+.dmc-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.7rem 0.85rem 0.9rem 0.85rem;
+}
+
+.dmc-day {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dmc-title {
+  font-family: var(--pf-heading-font);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  line-height: 1.15;
+}
+
+.dmc-author {
+  font-size: 0.85rem;
+}
+
+.dmc-detail[hidden] {
+  display: none !important;
+}
+
+/* Map dialog */
+.dmc-dialog {
+  width: min(1100px, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: 2px solid var(--pf-black);
+  border-top: 6px solid var(--pf-gold);
+  background: #ffffff;
+  color: var(--pf-black);
+}
+
+.dmc-dialog::backdrop {
+  background: rgba(48, 48, 48, 0.75);
+}
+
+.dmc-dialog,
+.dmc-dialog * {
+  color: var(--pf-black);
+}
+
+.dmc-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 2;
+  margin: 0.4rem 0.4rem 0 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 2px solid var(--pf-black);
+  background: var(--pf-gold);
+  font-size: 1.5rem;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.dmc-close:hover,
+.dmc-close:focus-visible {
+  background: var(--pf-black);
+  color: var(--pf-gold);
+}
+
+.dmc-dialog-body {
+  padding: 1.2rem 1.5rem 1.5rem 1.5rem;
+}
+
+.dmc-dialog-body .dmc-full-link {
+  display: block;
+  cursor: zoom-in;
+}
+
+.dmc-dialog-body .dmc-full {
+  display: block;
+  max-width: 100%;
+  max-height: 75vh;
+  margin: 0 auto;
+  background: var(--pf-grey);
+}
+
+.dmc-info {
+  margin: 1.2rem 0 0.8rem 0;
+}
+
+.dmc-info p {
+  margin: 0 0 0.5rem 0;
+}
+
+.dmc-detail-title {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin: 0.2rem 0;
+  border-bottom: 4px solid var(--pf-gold);
+  display: inline-block;
+}
+
+.dmc-info .dmc-desc {
+  line-height: 1.5;
+  margin-top: 0.8rem;
+}
+
+.dmc-info .dmc-desc p,
+.dmc-info .dmc-desc ul {
+  margin: 0 0 0.7rem 0;
+}
+
+.dmc-pkgs code {
+  font-size: 0.78rem;
+  background: var(--pf-grey);
+  padding: 0.1rem 0.35rem;
+  margin-right: 0.2rem;
+}
+
+.dmc-dialog-body div.sourceCode {
+  margin: 0.5rem 0 1rem 0;
+  border-left: 4px solid var(--pf-gold);
+}
+
+.dmc-dialog-body pre {
+  font-size: 0.8rem;
+  max-height: 22rem;
+}
+
+.dmc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.dmc-links a {
+  display: inline-block;
+  font-family: var(--pf-heading-font);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--pf-black);
+  background: var(--pf-gold);
+}
+
+.dmc-links a:hover,
+.dmc-links a:focus-visible {
+  background: var(--pf-black);
+  color: var(--pf-gold);
+}
+
+@media (max-width: 991.98px) {
+  .pf-gallery { width: auto; margin-left: 0; }
+}
+
+@media (max-width: 600px) {
+  .dmc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .dmc-meta { padding: 0.5rem 0.6rem 0.7rem 0.6rem; }
+  .dmc-title { font-size: 0.85rem; }
+  .dmc-dialog { width: 100vw; max-width: 100vw; max-height: 100vh; margin: 0; border-left: 0; border-right: 0; }
+  .dmc-dialog-body { padding: 0.8rem; }
+}
